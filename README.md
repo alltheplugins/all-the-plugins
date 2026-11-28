@@ -7,6 +7,8 @@ Free audio plugins from [alltheplugins.com](https://alltheplugins.com). Choose a
 ---
 | Plugin |
 | --- |
+| [ATP Cleanup](ATP-CLEANUP.md) |
+| [ATP Finish](ATP-FINISH.md) |
 | [ATP 808](ATP-808.md) |
 | [ATP G++](ATP-G-PLUS-PLUS.md) |
 | [Tiny Toaster](ATP-TINY-TOASTER.md) |
