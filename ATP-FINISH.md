@@ -9,11 +9,9 @@ Adaptive resonance suppression for a bright, polished vocal that sits in the mix
 
 # Overview
 ---
-Finish takes the sting out of a bright vocal. Its adaptive resonance suppression follows ringing peaks from vowel to vowel, so you can keep the lead up front in the mix and spend less time chasing frequencies with EQ.
+Put Finish last in your vocal chain, after compression and tone shaping. When a vowel rings out above the mix, Finish eases the harshness so the vocal stays clear and present.
 
-The intelligent detector listens across 57 bands centered roughly 1.35–6.8 kHz for narrow, lingering peaks, with protection for musical harmonics and broad hiss. Those bands decide how much processing to blend in. The actual spectral cuts adapt frequency by frequency as the sound changes, easing off when the ringing fades.
-
-On a driven bass, a persistent metallic ring around 3 kHz is a plausible fit. A boomy note around 90 Hz on its own will generally trigger little correction.
+The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 kHz, for narrow peaks that linger. It backs off on natural vocal harmonics and broad hiss. The resonance engine adjusts its cuts as the phrase changes and releases them as the ringing fades.
 
 
 # Downloads
@@ -35,7 +33,7 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 | --- | --- |
 | Finish knob | Noon applies the full adaptive finish. Turn left to blend in the original vocal, reaching dry at −100. Turn right to deepen the cuts on detected resonances, up to +100. |
 | Small readout | Double-click to enter a signed value or Auto. Press Enter to apply or Escape to cancel. |
-| Amber power button | Click and release to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
+| Amber power button | Click the amber lamp to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
 
 
 # License

@@ -36,7 +36,7 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 | --- | --- |
 | Cleanup knob | Noon applies the adaptive cleanup. Turn left to blend in the original vocal, reaching dry at −100. Turn right for deeper breath reduction, up to +100. Rumble, plosive and sibilance control stay at their Auto settings on the positive side. |
 | Small readout | Double-click to enter a signed value or Auto. Press Enter to apply or Escape to cancel. |
-| Amber power button | Click and release to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
+| Amber power button | Click the amber lamp to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
 
 
 # License
