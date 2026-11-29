@@ -32,11 +32,14 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 | Platform | Format | Download |
 | --- | --- | --- |
 | Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8e73553752b8d38ee64ca1074a59436b9fb0bb20/downloads/windows/ATP-Smooth-e-1.1.0-Windows-VST3.zip) |
-| macOS | VST3 / AU | Coming soon |
+| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b359aee70e8c6d41cd91cfcb4dbaf8b38cb937ce/downloads/macos/ATP-Smooth-e-1.1.0-macOS-VST3.zip) |
+| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b359aee70e8c6d41cd91cfcb4dbaf8b38cb937ce/downloads/macos/ATP-Smooth-e-1.1.0-macOS-AU.zip) |
 
 
 # Install and use
 ---
+For Mac VST3, extract the ZIP and copy the .vst3 bundle to `~/Library/Audio/Plug-Ins/VST3/`. For Mac AU, copy the .component bundle to `~/Library/Audio/Plug-Ins/Components/`. Restart or rescan the host.
+
 Extract the ZIP and copy the complete .vst3 folder into `C:\Program Files\Common Files\VST3`, then reopen and rescan your host. Close the host before replacing an installed plug-in.
 
 Controls and quality settings can be adjusted during playback. The host compensates the reported processing delay; live monitoring includes that delay. A stereo instance requires a stereo external-sidechain bus.

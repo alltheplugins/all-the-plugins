@@ -17,12 +17,16 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 | Platform | Format | Download |
 | --- | --- | --- |
 | Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/193b1e13513439513fcc96c641299589632fa9cc/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.0.zip) |
+| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/963721c9a305301024d61d349b12fcd3ad17164e/downloads/macos/ATP-Cleanup-1.1.0-macOS-VST3.zip) |
+| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/963721c9a305301024d61d349b12fcd3ad17164e/downloads/macos/ATP-Cleanup-1.1.0-macOS-AU.zip) |
 
-Mac VST3 and AU are coming soon.
+
 
 
 # Install and use
 ---
+For Mac VST3, extract the ZIP and copy the .vst3 bundle to `~/Library/Audio/Plug-Ins/VST3/`. For Mac AU, copy the .component bundle to `~/Library/Audio/Plug-Ins/Components/`. Restart or rescan the host.
+
 Extract the ZIP and copy the complete `ATP Cleanup.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` for the current user, or `C:\Program Files\Common Files\VST3` for all users. Restart or rescan your DAW, then insert Cleanup before your compressor.
 
 Cleanup opens at **Auto** with processing on. It supports mono and stereo at 44.1, 48, 88.2 and 96 kHz and reports its lookahead to the host for delay compensation.
