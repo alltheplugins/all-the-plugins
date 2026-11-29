@@ -16,7 +16,7 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
-**v1.1 — Windows VST3**
+**v1.1 - Windows VST3**
 
 - Adjust controls and quality settings during playback without stopping the transport.
 - Improved performance and responsiveness, especially at higher quality settings and smaller audio buffers.
