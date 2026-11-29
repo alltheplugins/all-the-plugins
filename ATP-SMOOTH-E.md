@@ -2,32 +2,44 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.0
+**Release version:** v1.1
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
 
 # Overview
 ---
-Use smoothe(e) to tame harshness on any sound source. A fixed EQ cut stays on the whole time. smooth(e) follows the sound and reduces resonances as they come up. Use the on-screen curve to tell it where to focus.
+Use smooth(e) to tame harshness on any sound source. A fixed EQ cut stays on the whole time. smooth(e) follows the sound and reduces resonances as they come up. Use the on-screen curve to tell it where to focus.
 
 Start in **Soft** mode and bring up **Depth** until the problem sits back in the mix. Try **Hard** for a more assertive response. Switch on **Delta** to hear exactly what youâ€™re taking out. If you hear too much of the sound you want to keep, back off Depth.
+
+
+# Release notes
+---
+**v1.1 — Windows VST3**
+
+- Adjust controls and quality settings during playback without stopping the transport.
+- Improved performance and responsiveness, especially at higher quality settings and smaller audio buffers.
+- Fixed a potential freeze when saving plug-in settings.
+- Fixed mouse clicks reaching controls hidden behind open settings panels.
+- Preserved the existing processing sound, presets and automation compatibility.
+
+**Latency change:** This update uses host-compensated buffering. Total latency is **128 ms at 48/96 kHz with standard buffers**. Your DAW compensates playback timing; live monitoring includes the delay. Larger buffers can require additional latency.
 
 
 # Downloads
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Smooth-e-1.0.0-Windows-VST3.zip) |
-| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Smooth-e-1.0.0-macOS-VST3.zip) |
-| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Smooth-e-1.0.0-macOS-AU.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8e73553752b8d38ee64ca1074a59436b9fb0bb20/downloads/windows/ATP-Smooth-e-1.1.0-Windows-VST3.zip) |
+| macOS | VST3 / AU | Coming soon |
 
 
 # Install and use
 ---
-Extract the individual download and copy the complete plug-in bundle into your plug-in folder, then reopen and rescan the host. On Windows, use `C:\Program Files\Common Files\VST3`. On Mac, use `~/Library/Audio/Plug-Ins/VST3` for VST3 or `~/Library/Audio/Plug-Ins/Components` for AU.
+Extract the ZIP and copy the complete .vst3 folder into `C:\Program Files\Common Files\VST3`, then reopen and rescan your host. Close the host before replacing an installed plug-in.
 
-Mac: Apple Silicon. Use the host bypass control. A stereo instance requires a stereo external-sidechain bus. Choose quality settings while playback is stopped.
+Controls and quality settings can be adjusted during playback. The host compensates the reported processing delay; live monitoring includes that delay. A stereo instance requires a stereo external-sidechain bus.
 
 Double-click a knob to reset it, or its value for numeric entry. Shift gives fine adjustment. Undo and redo apply to editor changes.
 
