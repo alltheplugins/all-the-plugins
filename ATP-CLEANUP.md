@@ -1,27 +1,24 @@
 # ATP Cleanup
 ---
-Intelligent vocal cleanup that replaces four plug-ins with one knob.
+Adaptive vocal cleanup with one knob.
 
-**Release version:** v1.0.0
+**Release version:** v1.1
 
 ![ATP Cleanup editor](screenshots/ATP-Cleanup.png)
 
 
 # Overview
 ---
-Insert Cleanup before the vocal compressor so inhales and thumps stay under control when you bring the vocal up. Four adaptive processors follow each phrase.
-
-- The **de-ploser** detects the low-frequency burst on a hard P or B and turns down the thump.
-- The **rumble filter** moves its high-pass cutoff when it hears sustained sub-bass. It checks the singer’s pitch to protect low notes.
-- **Breath control** uses spectral shape, voicing and the recording’s noise floor to recognize inhales. At Auto, it reduces the detected breath component by 7 dB. Turning past noon brings the body and airy top of an inhale down together.
-- The **de-esser** compares hiss with the body of the voice and softens sibilance as it happens.
+Control breaths, plosives, rumble and sibilance before compression. Adaptive noise suppression reduces background noise in the gaps between words and phrases, helping keep compression from bringing it forward. Smooth transitions and vocal protection help preserve attacks and natural word endings.
 
 
 # Downloads
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f74159bd780e9127639e59d70721b03aa90deb31/downloads/windows/ATP-Cleanup-Windows-VST3-1.0.0.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/193b1e13513439513fcc96c641299589632fa9cc/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.0.zip) |
+
+Mac VST3 and AU are coming soon.
 
 
 # Install and use
@@ -34,9 +31,19 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 | Control | Behavior |
 | --- | --- |
-| Cleanup knob | Noon applies the adaptive cleanup. Turn left to blend in the original vocal, reaching dry at −100. Turn right for deeper breath reduction, up to +100. Rumble, plosive and sibilance control stay at their Auto settings on the positive side. |
+| Cleanup knob | Noon applies adaptive cleanup, including background-noise suppression. Turn left to blend in the original vocal, reaching dry at −100. Turn right for deeper breath and gap-noise reduction, up to +100. Rumble, plosive and sibilance control stay at their Auto settings on the positive side. |
 | Small readout | Double-click to enter a signed value or Auto. Press Enter to apply or Escape to cancel. |
 | Amber power button | Click the amber lamp to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
+
+
+# Release notes
+---
+**v1.1**
+
+- Added adaptive noise suppression for background noise between words and phrases, including noise that is not a breath.
+- Smooth transitions help preserve vocal attacks, consonants and natural word endings.
+- Noise suppression follows the existing Cleanup knob, with no additional latency.
+- Existing automation and saved-session compatibility are preserved.
 
 
 # License
