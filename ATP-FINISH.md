@@ -2,7 +2,7 @@
 ---
 Adaptive resonance suppression for a bright, polished vocal that sits in the mix.
 
-**Release version:** v1.0.0
+**Release version:** v1.0.1
 
 ![ATP Finish editor](screenshots/ATP-Finish.png)
 
@@ -18,7 +18,7 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f74159bd780e9127639e59d70721b03aa90deb31/downloads/windows/ATP-Finish-Windows-VST3-1.0.0.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5803e9cd1d70f9ba3833fb00b26739104b9d5d0c/downloads/windows/ATP-Finish-Windows-VST3-1.0.1.zip) |
 
 
 # Install and use
@@ -35,6 +35,14 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 | Small readout | Double-click to enter a signed value or Auto. Press Enter to apply or Escape to cancel. |
 | Amber power button | Click the amber lamp to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
 
+
+# Release notes
+
+**v1.0.1 - Windows VST3**
+
+- Updated ATP branding in the plug-in header and added an issue-report link.
+- [Report an issue privately](https://alltheplugins.com/report/) without an account. You choose what to share and whether to include optional diagnostics.
+- You can also [open a public GitHub issue](https://github.com/alltheplugins/all-the-plugins/issues/new) with a GitHub account.
 
 # License
 ---

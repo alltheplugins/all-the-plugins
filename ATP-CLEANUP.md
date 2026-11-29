@@ -2,7 +2,7 @@
 ---
 Adaptive vocal cleanup with one knob.
 
-**Release version:** v1.1
+**Release version:** v1.1.1
 
 ![ATP Cleanup editor](screenshots/ATP-Cleanup.png)
 
@@ -16,7 +16,7 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/193b1e13513439513fcc96c641299589632fa9cc/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.0.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5803e9cd1d70f9ba3833fb00b26739104b9d5d0c/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.1.zip) |
 | macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/963721c9a305301024d61d349b12fcd3ad17164e/downloads/macos/ATP-Cleanup-1.1.0-macOS-VST3.zip) |
 | macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/963721c9a305301024d61d349b12fcd3ad17164e/downloads/macos/ATP-Cleanup-1.1.0-macOS-AU.zip) |
 
@@ -41,6 +41,13 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 
 # Release notes
+
+**v1.1.1 - Windows VST3**
+
+- Updated ATP branding in the plug-in header and added an issue-report link.
+- [Report an issue privately](https://alltheplugins.com/report/) without an account. You choose what to share and whether to include optional diagnostics.
+- You can also [open a public GitHub issue](https://github.com/alltheplugins/all-the-plugins/issues/new) with a GitHub account.
+- The Mac VST3 and AU downloads remain at v1.1.0 and do not include this Windows update.
 ---
 **v1.1**
 
