@@ -2,7 +2,7 @@
 ---
 Adaptive resonance suppression for a bright, polished vocal that sits in the mix.
 
-**Release version:** v1.0.1
+**Release version:** v1.1
 
 ![ATP Finish editor](screenshots/ATP-Finish.png)
 
@@ -18,31 +18,45 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5803e9cd1d70f9ba3833fb00b26739104b9d5d0c/downloads/windows/ATP-Finish-Windows-VST3-1.0.1.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9c8d46d7e7e4d683827ee161b3d2c6d07f3fc02f/downloads/windows/ATP-Finish-Windows-VST3-1.1.0.zip) |
+
+Mac VST3 and AU are coming soon.
 
 
 # Install and use
 ---
 Extract the ZIP and copy the complete `ATP Finish.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` for the current user, or `C:\Program Files\Common Files\VST3` for all users. Restart or rescan your DAW, then insert Finish after compression and tone shaping.
 
-Finish opens at **Auto** with processing on. It supports mono and stereo at 44.1, 48, 88.2 and 96 kHz and reports its processing latency to the host for delay compensation.
+Finish opens at **Auto** with processing on. It supports mono and stereo at 44.1, 48, 88.2 and 96 kHz. Total latency is normally 128 ms at 48/96 kHz, about 139.3 ms at 44.1/88.2 kHz; large host blocks may add more. The DAW can compensate playback timing, while live monitoring includes that delay.
+
+Existing automation and session recall remain compatible. Recalled settings above Auto now intentionally apply stronger resonance reduction.
 
 Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the wheel or arrow keys. Double-click or Ctrl-click the knob to reset it to Auto. The knob and power switch support host automation and session recall.
 
 | Control | Behavior |
 | --- | --- |
-| Finish knob | Noon applies the full adaptive finish. Turn left to blend in the original vocal, reaching dry at −100. Turn right to deepen the cuts on detected resonances, up to +100. |
+| Finish knob | Noon applies the full adaptive finish. Turn left to blend in the original vocal, reaching dry at −100. Turn right for progressively deeper cuts on detected resonances, up to +100. |
+| Undo / Redo | Step backward or forward through edits using the icons in the ATP support bar. |
+| ? menu | Open the user guide or issue-report options. Nothing is submitted automatically. |
 | Small readout | Double-click to enter a signed value or Auto. Press Enter to apply or Escape to cancel. |
 | Amber power button | Click the amber lamp to toggle processing. The lamp lights when processing is on and follows the DAW's bypass control. |
 
 
 # Release notes
+---
+**v1.1 - Windows VST3**
+
+- Deeper resonance reduction across the upper half of the Finish knob, while Auto and the lower half retain their sound.
+- Buffered processing improves playback reliability at small buffers. The additional delay is reported to the DAW for compensation; total latency is normally 128 ms at 48 or 96 kHz.
+- Fixed session saving during simultaneous control changes.
+- Taller ATP support bar with Undo/Redo, and corrected numeric-entry placement.
 
 **v1.0.1 - Windows VST3**
 
 - Updated ATP branding in the plug-in header and added an issue-report link.
 - [Report an issue privately](https://alltheplugins.com/report/) without an account. You choose what to share and whether to include optional diagnostics.
 - You can also [open a public GitHub issue](https://github.com/alltheplugins/all-the-plugins/issues/new) with a GitHub account.
+
 
 # License
 ---
