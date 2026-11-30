@@ -19,12 +19,14 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 | Platform | Format | Download |
 | --- | --- | --- |
 | Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9c8d46d7e7e4d683827ee161b3d2c6d07f3fc02f/downloads/windows/ATP-Finish-Windows-VST3-1.1.0.zip) |
-
-Mac VST3 and AU are coming soon.
+| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-VST3.zip) |
+| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-AU.zip) |
 
 
 # Install and use
 ---
+On Mac, extract the ZIP. Copy the .vst3 bundle to ~/Library/Audio/Plug-Ins/VST3/ or the .component bundle to ~/Library/Audio/Plug-Ins/Components/, then restart or rescan your DAW.
+
 Extract the ZIP and copy the complete `ATP Finish.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` for the current user, or `C:\Program Files\Common Files\VST3` for all users. Restart or rescan your DAW, then insert Finish after compression and tone shaping.
 
 Finish opens at **Auto** with processing on. It supports mono and stereo at 44.1, 48, 88.2 and 96 kHz. Total latency is normally 128 ms at 48/96 kHz, about 139.3 ms at 44.1/88.2 kHz; large host blocks may add more. The DAW can compensate playback timing, while live monitoring includes that delay.
@@ -44,6 +46,10 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+**v1.1 - Mac VST3 and AU**
+
+- Finish v1.1 is available for Mac as VST3 and AU, with the same changes listed below.
+
 **v1.1 - Windows VST3**
 
 - Deeper resonance reduction across the upper half of the Finish knob, while Auto and the lower half retain their sound.
@@ -55,7 +61,6 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 - Updated ATP branding in the plug-in header and added an issue-report link.
 - [Report an issue privately](https://alltheplugins.com/report/) without an account. You choose what to share and whether to include optional diagnostics.
-- You can also [open a public GitHub issue](https://github.com/alltheplugins/all-the-plugins/issues/new) with a GitHub account.
 
 
 # License
