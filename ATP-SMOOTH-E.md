@@ -2,7 +2,7 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.1.2
+**Release version:** v1.1.3
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
@@ -16,6 +16,13 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+
+**v1.1.3 - Windows VST3, Mac AU and VST3**
+
+- **new:**
+- **Mac (AU and VST3):** Plugin UI now properly renders when the DAW changes the editor scale.
+- **Windows (VST3):** Plugin UI now properly renders at very large window sizes.
+- **Windows (VST3):** The plugin now stops waiting after two seconds if background audio processing stalls during pre-rendering.
 
 **v1.1.2 - Windows VST3**
 
@@ -47,9 +54,9 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/31eff1c5551b3d2fa05f069447cb1727282c227b/downloads/windows/ATP-Smooth-e-1.1.2-Windows-VST3.zip) |
-| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e66b9ed50108e20e4eacf9ff1a0d978fe0fbfa43/downloads/macos/ATP-Smooth-e-1.1.1-macOS-VST3.zip) |
-| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e66b9ed50108e20e4eacf9ff1a0d978fe0fbfa43/downloads/macos/ATP-Smooth-e-1.1.1-macOS-AU.zip) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/0f2b6a8191972c0d363eb6d7d9e38dcdde5899a6/downloads/windows/ATP-Smooth-e-1.1.3-Windows-VST3.zip) |
+| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ead28f1b91a7b347e9ac12c6eecb044a44cab05f/downloads/macos/ATP-Smooth-e-1.1.3-macOS-VST3.zip) |
+| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ead28f1b91a7b347e9ac12c6eecb044a44cab05f/downloads/macos/ATP-Smooth-e-1.1.3-macOS-AU.zip) |
 
 
 # Install and use
