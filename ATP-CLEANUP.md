@@ -18,7 +18,7 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ff149aef21a1ef8fd5ff69fc20edc7fabdf16bc7/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.2.zip) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/fa860dd66069622117ff54cb7d2fb2d70e1ce136/downloads/macos/ATP-Cleanup-1.1.2-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e66b9ed50108e20e4eacf9ff1a0d978fe0fbfa43/downloads/macos/ATP-Cleanup-1.1.1-macOS-AU.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/549574b890665035731e6cbf1f8d41bbf973837f/downloads/macos/ATP-Cleanup-1.1.2-macOS-AU.zip) |
 
 
 
@@ -41,6 +41,13 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+
+**v1.1.2 - Mac AU**
+
+- Fixed artwork seams and stray pixels around the knob.
+- Fixed issue causing plugin UI to sometimes appear at 200% scale.
+- Added Undo and Redo.
+- Fixed clipping when the DAW resizes the plug-in window.
 
 **v1.1.2 - Windows VST3 and Mac VST3**
 
