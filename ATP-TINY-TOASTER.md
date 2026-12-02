@@ -2,7 +2,7 @@
 ---
 Tube-style saturation with drive, bias and parallel mix.
 
-**Release version:** v1.0.0
+**Release version:** v1.0.1
 
 ![Tiny Toaster editor](screenshots/ATP-Tiny-Toaster.png)
 
@@ -12,13 +12,22 @@ Tube-style saturation with drive, bias and parallel mix.
 Add saturation to drums, vocals or instruments, then blend the processed signal with the dry sound. Bias selects an alternate saturation response for a different texture.
 
 
+# Release notes
+---
+**v1.0.1 - Windows VST3, Mac AU and VST3**
+
+- Moved the plug-in name into the top bar and removed the old heading row.
+- Added Undo and Redo.
+- **Mac (AU):** Fixed clipping when the DAW resizes the plug-in window.
+
+
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/windows/ATP-Tiny-Toaster-Windows-VST3-1.0.0.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-VST3-1.0.0.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-AU-1.0.0.zip) |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/82e5687b1ffe836785b0fb9c4197bc3cdaf6813b/downloads/windows/ATP-Tiny-Toaster-1.0.1-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Tiny-Toaster-1.0.1-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Tiny-Toaster-1.0.1-macOS-AU.zip) |
 
 # Install and use
 ---

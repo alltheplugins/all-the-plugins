@@ -2,18 +2,27 @@
 ---
 A stereo compressor and limiter with automatic level compensation, adaptive recovery and three simple controls.
 
-**Release version:** v1.0
+**Release version:** v1.0.1
 
 ![Redux Axx editor](screenshots/ATP-Redux-Axx.png)
+
+
+# Release notes
+---
+**v1.0.1 - Windows VST3, Mac AU and VST3**
+
+- Moved the plug-in name into the top bar and removed the old heading row.
+- Added Undo and Redo.
+- **Mac (AU):** Fixed clipping when the DAW resizes the plug-in window.
 
 
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/db691052cc5cad254a979e5ea04f703c27d422fb/downloads/windows/ATP-Redux-Axx-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Redux-Axx-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Redux-Axx-macOS-universal-AU.zip) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/82e5687b1ffe836785b0fb9c4197bc3cdaf6813b/downloads/windows/ATP-Redux-Axx-1.0.1-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Redux-Axx-1.0.1-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Redux-Axx-1.0.1-macOS-AU.zip) |
 
 # Install and use
 ---
