@@ -14,12 +14,11 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 
 # Downloads
 ---
-| Platform | Format | Download |
-| --- | --- | --- |
-| Windows | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/windows/ATP-Tiny-Toaster-Windows-VST3-1.0.0.zip) |
-| macOS universal | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-VST3-1.0.0.zip) |
-| macOS universal | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-AU-1.0.0.zip) |
-
+| Platform | Minimum OS | Format | Download |
+| --- | --- | --- | --- |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/windows/ATP-Tiny-Toaster-Windows-VST3-1.0.0.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-VST3-1.0.0.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tiny-Toaster-macOS-AU-1.0.0.zip) |
 
 # Install and use
 ---

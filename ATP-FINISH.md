@@ -16,12 +16,11 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 
 # Downloads
 ---
-| Platform | Format | Download |
-| --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9c8d46d7e7e4d683827ee161b3d2c6d07f3fc02f/downloads/windows/ATP-Finish-Windows-VST3-1.1.0.zip) |
-| macOS | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-VST3.zip) |
-| macOS | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-AU.zip) |
-
+| Platform | Minimum OS | Format | Download |
+| --- | --- | --- | --- |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9c8d46d7e7e4d683827ee161b3d2c6d07f3fc02f/downloads/windows/ATP-Finish-Windows-VST3-1.1.0.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-AU.zip) |
 
 # Install and use
 ---

@@ -14,13 +14,13 @@ Free audio plugins from [alltheplugins.com](https://alltheplugins.com). Choose a
 | [Tiny Toaster](ATP-TINY-TOASTER.md) |
 | [smooth(e)](ATP-SMOOTH-E.md) |
 | [Vocal Intensity](ATP-VOCAL-INTENSITY.md) |
-| [Double Trouble](ATP-OFFSET-CHOIR.md) |
-| [Redux Axx](ATP-VELVET-CINCH.md) |
-| [Redux Vox](ATP-QUIET-VERSE.md) |
-| [Redux Compressor](ATP-SATIN-TETHER.md) |
-| [Redux Equalizer](ATP-LINEN-CURVE.md) |
-| [UltraTap](ATP-ECHO-PARCEL.md) |
-| [Tubular CL-1B](ATP-TUBULAR-CL-1B-MK-II.md) |
+| [Double Trouble](ATP-DOUBLE-TROUBLE.md) |
+| [Redux Axx](ATP-REDUX-AXX.md) |
+| [Redux Vox](ATP-REDUX-VOX.md) |
+| [Redux Compressor](ATP-REDUX-COMPRESSOR.md) |
+| [Redux Equalizer](ATP-REDUX-EQUALIZER.md) |
+| [UltraTap](ATP-ULTRATAP.md) |
+| [Tubular CL-1B](ATP-TUBULAR-CL-1B.md) |
 | [FetSlap](ATP-FETSLAP.md) |
 | [Demon Love](ATP-DEMON-LOVE.md) |
 | [DriveComp](ATP-DRIVECOMP.md) |
