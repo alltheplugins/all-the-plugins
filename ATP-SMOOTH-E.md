@@ -2,7 +2,7 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.1.4
+**Release version:** v1.1.5
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
@@ -16,6 +16,10 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+
+**v1.1.5 - Windows VST3, Mac AU and VST3**
+
+- Moved Undo and Redo into the top bar and removed the empty row underneath.
 
 **v1.1.4 - Mac AU and VST3**
 
@@ -58,9 +62,9 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/0f2b6a8191972c0d363eb6d7d9e38dcdde5899a6/downloads/windows/ATP-Smooth-e-1.1.3-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/cc096704c5dfe1647a54b7aa1e3450a5063429ba/downloads/macos/ATP-Smooth-e-1.1.4-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/cc096704c5dfe1647a54b7aa1e3450a5063429ba/downloads/macos/ATP-Smooth-e-1.1.4-macOS-AU.zip) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86ba8cbecffa42df844d0ac61bef9d8b80007802/downloads/windows/ATP-Smooth-e-1.1.5-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/6486eacde7aaa0aff443e54bd2b0b82b5126a9db/downloads/macos/ATP-Smooth-e-1.1.5-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/6486eacde7aaa0aff443e54bd2b0b82b5126a9db/downloads/macos/ATP-Smooth-e-1.1.5-macOS-AU.zip) |
 
 # Install and use
 ---
