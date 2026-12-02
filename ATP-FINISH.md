@@ -2,7 +2,7 @@
 ---
 Adaptive resonance suppression for a bright, polished vocal that sits in the mix.
 
-**Release version:** v1.1
+**Release version:** v1.1.1
 
 ![ATP Finish editor](screenshots/ATP-Finish.png)
 
@@ -18,9 +18,9 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9c8d46d7e7e4d683827ee161b3d2c6d07f3fc02f/downloads/windows/ATP-Finish-Windows-VST3-1.1.0.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/3d566b9e55e9459ac37c0d8bb2f160b69ffaa40e/downloads/macos/ATP-Finish-1.1.0-macOS-AU.zip) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b45f6a9f98b9a03ac666bc37ee61ac4e5ef58eec/downloads/windows/ATP-Finish-1.1.1-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-AU.zip) |
 
 # Install and use
 ---
@@ -45,6 +45,15 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+
+**v1.1.1 - Windows VST3, Mac AU and VST3**
+
+- Fixed artwork seams and raised the decorative rails.
+- Fixed issue causing plugin UI to sometimes appear at 200% scale.
+- Added Undo and Redo.
+- **Windows and Mac (VST3):** Fixed an issue that could stall the DAW during pre-rendering.
+- **Mac (AU):** Fixed clipping when the DAW resizes the plug-in window.
+
 **v1.1 - Mac VST3 and AU**
 
 - Finish v1.1 is available for Mac as VST3 and AU, with the same changes listed below.
