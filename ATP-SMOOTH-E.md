@@ -2,7 +2,7 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.1.9
+**Release version:** v1.2
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
@@ -16,6 +16,15 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+**smooth(e) 1.2**
+
+- Smoother graph animation and snappier controls, with fewer redraws to cut down on flicker.
+- Stopped unnecessary redraws after playback stops.
+- Fixed unintended resizing that could clip or distort the plugin window.
+- Manually entered values now stay saved when changing focus, window size, or display scale.
+- Fixed sidebar panels closing unexpectedly when changing settings.
+- Added a notarized Mac installer. Choose AU, VST3, or both.
+
 
 **smooth(e) 1.1.9 · Windows VST3**
 - Smoother graph animation and more responsive controls.
@@ -77,9 +86,10 @@ Existing presets and automation remain compatible.
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/a2e16fa9d63f991aa72f297f93721790f88d3859/downloads/windows/ATP-smooth-e-1.1.9-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/616b228acc3a76a389bed08e169ffebc2749c6e3/downloads/macos/ATP-Smooth-e-1.1.9-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/616b228acc3a76a389bed08e169ffebc2749c6e3/downloads/macos/ATP-Smooth-e-1.1.9-macOS-AU.zip) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/windows/ATP-smooth-e-1.2.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-smooth-e-1.2.0-macOS.pkg) |
+| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-VST3.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-AU.zip) |
 
 # Install and use
 ---

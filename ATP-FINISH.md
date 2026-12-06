@@ -19,6 +19,7 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b45f6a9f98b9a03ac666bc37ee61ac4e5ef58eec/downloads/windows/ATP-Finish-1.1.1-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Finish-1.1.1-macOS.pkg) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-VST3.zip) |
 | macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-AU.zip) |
 
@@ -45,6 +46,10 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+**Finish 1.1.1 and Cleanup 1.1.2**
+
+- Added notarized Mac installers with a choice of AU, VST3, or both. The plug-ins are unchanged.
+
 
 **v1.1.1 - Windows VST3, Mac AU and VST3**
 
