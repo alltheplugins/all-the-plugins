@@ -24,6 +24,7 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 - Manually entered values now stay saved when changing focus, window size, or display scale.
 - Fixed sidebar panels closing unexpectedly when changing settings.
 - Added a notarized Mac installer. Choose AU, VST3, or both.
+- Fixed a Mac installer permissions issue that could keep AU and VST3 plug-ins from appearing in your DAW.
 
 
 **smooth(e) 1.1.9 · Windows VST3**
@@ -87,7 +88,7 @@ Existing presets and automation remain compatible.
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/windows/ATP-smooth-e-1.2.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-smooth-e-1.2.0-macOS.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/62a961fe48fb5f35ebdd60f44950784743fac1f7/downloads/macos/ATP-smooth-e-1.2.0-installer-r5.pkg) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-VST3.zip) |
 | macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-AU.zip) |
 
