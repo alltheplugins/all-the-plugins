@@ -12,13 +12,20 @@ Drive and automatic leveling with high-pass, low-pass and bright-shaping control
 Bring a vocal forward with drive and automatic leveling, then shape its weight and top end with the filters. Blend the processed and original signal for a more restrained parallel treatment. The spectrum and output displays help you judge how the processing sits in the mix.
 
 
+# Release notes
+---
+**Mac AU 1.1.1**
+
+- Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
+
+
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Vocal-Intensity-Windows-VST3.zip) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Vocal-Intensity-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Vocal-Intensity-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Vocal-Intensity-1.1.1-macOS-universal-AU.zip) |
 
 # Install and use
 ---
