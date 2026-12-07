@@ -7,13 +7,20 @@ A four-voice stereo doubler with independent delay, detune, modulation and tone 
 ![Double Trouble editor](screenshots/ATP-Double-Trouble.png)
 
 
+# Release notes
+---
+**Mac AU 1.0.1**
+
+- Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
+
+
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/db691052cc5cad254a979e5ea04f703c27d422fb/downloads/windows/ATP-Double-Trouble-Windows-VST3.zip) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Double-Trouble-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Double-Trouble-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Double-Trouble-1.0.1-macOS-universal-AU.zip) |
 
 # Install and use
 ---

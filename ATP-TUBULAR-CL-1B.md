@@ -12,13 +12,20 @@ Opto-style compression with Vintage and Modern processing, flexible timing and p
 Shape vocal, bass and instrument dynamics with linked stereo compression and a VU-style meter. Choose Fixed, Manual or combined timing, then blend the compressed signal with the dry signal for more gradual control. Vintage and Modern processing offer two approaches to the compression, while detector filtering and external sidechain routing help tailor its response.
 
 
+# Release notes
+---
+**Mac AU 1.0.1**
+
+- Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
+
+
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Tubular-CL-1B-Windows-VST3.zip) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tubular-CL-1B-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tubular-CL-1B-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Tubular-CL-1B-1.0.1-macOS-universal-AU.zip) |
 
 # Install and use
 ---

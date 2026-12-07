@@ -12,13 +12,20 @@ ATP G++ is a faithful recreation of the SSL G-Comp 500 Series stereo bus compres
 ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to blend dry and compressed signals, the sidechain high-pass filter to reduce low-end triggering, or an external sidechain to key the compressor from another track in a compatible host. Select Off, 2×, or 4× oversampling.
 
 
+# Release notes
+---
+**Mac AU 1.0.1**
+
+- Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
+
+
 # Downloads
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ed6b867a02212142ba9346fc88aa2b07e865b29c/downloads/windows/ATP%20G%2B%2B.vst3) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/95366d2821cc9dd2a8dd96ab5ed89c9e1c3f93f7/downloads/macos/ATP-G-Plus-Plus-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/95366d2821cc9dd2a8dd96ab5ed89c9e1c3f93f7/downloads/macos/ATP-G-Plus-Plus-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-G-Plus-Plus-1.0.1-macOS-universal-AU.zip) |
 
 # Install and use
 ---
