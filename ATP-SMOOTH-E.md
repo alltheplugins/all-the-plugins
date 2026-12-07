@@ -2,7 +2,7 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.2
+**Release version:** v1.2.1
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
@@ -16,6 +16,11 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+**smooth(e) 1.2.1**
+
+- Fixed an issue where the plug-in’s Undo could overwrite a newer change from your DAW.
+
+
 **smooth(e) 1.2**
 
 - Smoother graph animation and snappier controls, with fewer redraws to cut down on flicker.
@@ -87,14 +92,12 @@ Existing presets and automation remain compatible.
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/windows/ATP-smooth-e-1.2.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/62a961fe48fb5f35ebdd60f44950784743fac1f7/downloads/macos/ATP-smooth-e-1.2.0-installer-r5.pkg) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/36735b3a528bd29cc0eb50410848caf57982d214/downloads/macos/ATP-Smooth-e-1.2.0-macOS-AU.zip) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/84fc6510409efcc1721bdd88c597efe55c07b6ed/downloads/windows/ATP-smooth-e-1.2.1-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/84fc6510409efcc1721bdd88c597efe55c07b6ed/downloads/macos/ATP-smooth-e-1.2.1-macOS.pkg) |
 
 # Install and use
 ---
-For Mac VST3, extract the ZIP and copy the .vst3 bundle to `~/Library/Audio/Plug-Ins/VST3/`. For Mac AU, copy the .component bundle to `~/Library/Audio/Plug-Ins/Components/`. Restart or rescan the host.
+For Mac, open the Mac Installer and follow the prompts. Choose AU, VST3, or both, then reopen or rescan your host.
 
 Extract the ZIP and copy the complete .vst3 folder into `C:\Program Files\Common Files\VST3`, then reopen and rescan your host. Close the host before replacing an installed plug-in.
 
