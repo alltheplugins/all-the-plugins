@@ -2,7 +2,7 @@
 ---
 Opto-style compression with Vintage and Modern processing, flexible timing and parallel blend.
 
-**Release version:** v1.0
+**Release version:** v1.0.2
 
 ![Tubular CL-1B editor](screenshots/ATP-Tubular-CL-1B.png)
 
@@ -14,6 +14,11 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 
 # Release notes
 ---
+**Mac 1.0.2**
+
+- Fixed an issue that could mute audio in the AU version in REAPER.
+- Added a notarized Mac installer. Choose AU, VST3, or both.
+
 **Mac AU 1.0.1**
 
 - Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
@@ -24,16 +29,13 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Tubular-CL-1B-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Tubular-CL-1B-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Tubular-CL-1B-1.0.1-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/bb9e579a88e1aa39bdc1984f7790b8d504c68ef5/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS.pkg) |
 
 # Install and use
 ---
 **Windows:** Extract the ZIP and copy the complete `ATP Tubular CL-1B.vst3` folder into `%CommonProgramFiles%\VST3` or your user VST3 folder, replacing the earlier Tubular bundle, then rescan your host. Keep a backup of the previous copy.
 
-**Mac VST3:** Extract the ZIP and copy the complete `.vst3` bundle into `~/Library/Audio/Plug-Ins/VST3/`, then rescan your host.
-
-**Mac AU:** Extract the ZIP and copy the complete `.component` bundle into `~/Library/Audio/Plug-Ins/Components/`, then rescan your AU host.
+**macOS:** Quit your DAW, open the installer, and choose AU, VST3, or both. If you installed a ZIP manually, move the old matching bundle out of your user plug-in folder before rescanning.
 
 Mac downloads are universal Apple Silicon / Intel builds for macOS 11 or later, Developer ID signed and Apple notarized. Back up the previous version outside the host scan folders before replacing it.
 
