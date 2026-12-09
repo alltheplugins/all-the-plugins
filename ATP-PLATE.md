@@ -17,7 +17,7 @@ ATP Plate is a plate reverb for adding depth and sustain to a track without givi
 | Platform | Format | Download |
 | --- | --- | --- |
 | Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/582fb9a918e121edb1eaa24606325f85c42f2d89/downloads/windows/ATP-Plate-Windows-VST3-1.0.0.zip) |
-| macOS | AU / VST3 | [Mac installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b0bc3b5c828e5c3f5fee1b0779754ab80478992a/downloads/macos/ATP-Plate-1.0.0-macOS.pkg) |
+| macOS | AU / VST3 | [Mac installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-Plate-1.0.0-macOS-r8.pkg) |
 
 Mac: Open the downloaded installer and select AU, VST3, or both. Reopen your DAW after installation.
 

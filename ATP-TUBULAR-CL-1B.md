@@ -34,7 +34,7 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Tubular-CL-1B-Windows-VST3.zip) |
-| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/96cc8614d8428e932c507e5ca202f4039b5c5949/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS-r7.pkg) |
+| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS-r8.pkg) |
 
 # Install and use
 ---

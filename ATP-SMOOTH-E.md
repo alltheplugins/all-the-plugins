@@ -109,7 +109,7 @@ Existing presets and automation remain compatible.
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/353288b7e2cd31c0289de96110e4fe063c357147/downloads/windows/ATP-smooth-e-1.2.3-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/96cc8614d8428e932c507e5ca202f4039b5c5949/downloads/macos/ATP-smooth-e-1.2.3-macOS-r7.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-smooth-e-1.2.3-macOS-r8.pkg) |
 
 # Install and use
 ---
