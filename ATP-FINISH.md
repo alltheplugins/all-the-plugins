@@ -2,7 +2,7 @@
 ---
 Adaptive resonance suppression for a bright, polished vocal that sits in the mix.
 
-**Release version:** v1.1.2
+**Release version:** v1.1.3
 
 ![ATP Finish editor](screenshots/ATP-Finish.png)
 
@@ -18,8 +18,8 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/1bf4bb2f12911b974f029d21aea4af5459366c04/downloads/windows/ATP-Finish-1.1.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-Finish-1.1.2-macOS-r8.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2af7f6c3675d9e3863131a34cf6c364a5460ab30/downloads/windows/ATP-Finish-1.1.3-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2af7f6c3675d9e3863131a34cf6c364a5460ab30/downloads/macos/ATP-Finish-1.1.3-macOS-r8.pkg) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-VST3.zip) |
 | macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-AU.zip) |
 
@@ -46,6 +46,10 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+**1.1.3**
+
+- Added Check for Updates to the Help menu.
+
 
 **Mac 1.1.2 installer update**
 
