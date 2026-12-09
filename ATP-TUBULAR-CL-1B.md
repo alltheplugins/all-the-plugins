@@ -2,7 +2,7 @@
 ---
 Opto-style compression with Vintage and Modern processing, flexible timing and parallel blend.
 
-**Release version:** v1.0.2
+**Release version:** v1.1.0
 
 ![Tubular CL-1B editor](screenshots/ATP-Tubular-CL-1B.png)
 
@@ -14,6 +14,11 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 
 # Release notes
 ---
+**1.1.0**
+
+- Added the standard ATP top bar with Undo, Redo, and Check for Updates.
+- Fixed an issue that could make Tubular CL‑1B drop to mono when a DAW requested a stereo sidechain.
+
 
 **Mac 1.0.2 installer update**
 
@@ -33,8 +38,8 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Tubular-CL-1B-Windows-VST3.zip) |
-| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS-r8.pkg) |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c658d63b3440619df631a16896179e1a3e6e0821/downloads/windows/ATP-Tubular-CL-1B-1.1.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c658d63b3440619df631a16896179e1a3e6e0821/downloads/macos/ATP-Tubular-CL-1B-1.1.0-macOS-r8.pkg) |
 
 # Install and use
 ---
