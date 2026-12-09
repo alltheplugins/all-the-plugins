@@ -1,0 +1,49 @@
+# ATP Plate
+---
+A workhorse plate reverb with a dense, smooth tail.
+
+**Release version:** v1.0
+
+![ATP Plate editor](screenshots/ATP-Plate.png)
+
+
+# Overview
+---
+ATP Plate is a plate reverb for adding depth and sustain to a track without giving it the sound of a particular room.
+
+
+# Downloads
+---
+| Platform | Format | Download |
+| --- | --- | --- |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/582fb9a918e121edb1eaa24606325f85c42f2d89/downloads/windows/ATP-Plate-Windows-VST3-1.0.0.zip) |
+
+Mac coming soon.
+
+
+# Install and use
+---
+Close your DAW. Extract the ZIP, copy the complete ATP Plate.vst3 folder to C:\Program Files\Common Files\VST3, then reopen and rescan your DAW. Replace older copies rather than keeping duplicates.
+
+| Control | Behavior |
+| --- | --- |
+| Decay | Sets the reverb time from 0.5 to 12 seconds. |
+| Mix | Blends the dry signal and reverb. |
+| Low Cut | Filters low frequencies from the reverb input without changing the dry signal. |
+
+
+# Release notes
+---
+### v1.0
+
+- My first reverb for All The Plugins: a plate with a dense, smooth tail and three controls: Decay, Mix, and Low Cut.
+- Check for updates from the Help menu.
+
+
+# License
+---
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
