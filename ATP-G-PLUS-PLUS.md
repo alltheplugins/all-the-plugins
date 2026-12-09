@@ -24,14 +24,13 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ed6b867a02212142ba9346fc88aa2b07e865b29c/downloads/windows/ATP%20G%2B%2B.vst3) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/95366d2821cc9dd2a8dd96ab5ed89c9e1c3f93f7/downloads/macos/ATP-G-Plus-Plus-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-G-Plus-Plus-1.0.1-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-G-PLUS-PLUS-1.0.1-macOS-r8.pkg) |
 
 # Install and use
 ---
 Download the standalone `ATP G++.vst3` file. First move any bundle folders named `ATP G++.vst3`, `ATP Bus-Comp.vst3` or `BusComp.vst3` outside all host scan folders. These names share the same plug-in identity. Copy the downloaded file directly to `C:\Program Files\Common Files\VST3`, then rescan plug-ins and load **ATP G++** on a track or bus. For later file updates, keep a backup outside the scan folders and replace the existing file.
 
-**Mac:** Extract the ZIP. Copy the .vst3 bundle to ~/Library/Audio/Plug-Ins/VST3/ or the .component bundle to ~/Library/Audio/Plug-Ins/Components/, then rescan your host. Signed and Notarized by Apple. Requires macOS 11 or later. Apple Silicon runtime tested; an Intel slice is included but was not runtime tested. External sidechain routing in AU requires a host that supports it.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included. External sidechain routing in AU requires a host that supports it.
 
 **Using the interface**
 

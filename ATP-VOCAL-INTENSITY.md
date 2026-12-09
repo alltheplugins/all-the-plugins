@@ -24,14 +24,13 @@ Bring a vocal forward with drive and automatic leveling, then shape its weight a
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Vocal-Intensity-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Vocal-Intensity-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Vocal-Intensity-1.1.1-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-VOCAL-INTENSITY-1.1.1-macOS-r8.pkg) |
 
 # Install and use
 ---
 **Windows:** Extract the ZIP and copy the complete `ATP Vocal Intensity.vst3` folder into `%LOCALAPPDATA%\Programs\Common\VST3` or your system VST3 folder, then rescan your host. Replace an existing copy of the same plugin. If the host retains the already-loaded previous editor, restart the host.
 
-**Mac:** Requires macOS 11 or later and a VST3 or AU host. Extract the ZIP and copy `ATP Vocal Intensity.vst3` to `~/Library/Audio/Plug-Ins/VST3/`, or `ATP Vocal Intensity.component` to `~/Library/Audio/Plug-Ins/Components/`. Reopen and rescan your host. The Mac packages are Developer ID signed and notarized by Apple. Universal Apple Silicon and Intel binaries are included; runtime validation was performed on Apple Silicon. AU uses 32-bit floating-point audio.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included. AU uses 32-bit floating-point audio.
 
 **Using the interface:** Drag or wheel the four knobs; double-click to reset and hold Shift for fine adjustment. Click BRIGHT or BUMP to toggle them. The tinted face, bold white label and glowing strip indicate ON. Click the lock for detented or smooth manual movement. Click the numeric PEAK readout to clear the held sample peak; the analog RMS needle continues normally. Editor controls leave transport keys with the host.
 

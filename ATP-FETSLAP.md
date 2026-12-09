@@ -24,14 +24,13 @@ Bring out the leading edge of drums and percussion, or add bite to picked guitar
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-FetSlap-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-FetSlap-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-FetSlap-1.0.1-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-FETSLAP-1.0.1-macOS-r8.pkg) |
 
 # Install and use
 ---
 **Windows:** Extract the individual ZIP and copy the complete `ATP FetSlap.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` or your system VST3 folder. Rescan plug-ins in your Windows x64 VST3 host, then add **ATP FetSlap** to a mono or stereo track.
 
-**Mac:** Requires macOS 11 or later and a VST3 or AU host. Extract the ZIP and copy `ATP FetSlap.vst3` to `~/Library/Audio/Plug-Ins/VST3/`, or `ATP FetSlap.component` to `~/Library/Audio/Plug-Ins/Components/`. Reopen and rescan your host. The Mac packages are Developer ID signed and notarized by Apple. Universal Apple Silicon and Intel binaries are included; runtime validation was performed on Apple Silicon. AU uses 32-bit floating-point audio.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included. AU uses 32-bit floating-point audio.
 
 **Separate plugin:** FetSlap can coexist with the earlier FET Slap. Existing FET Slap instances do not automatically become FetSlap instances; add this plugin separately.
 

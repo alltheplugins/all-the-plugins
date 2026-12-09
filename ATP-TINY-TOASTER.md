@@ -26,8 +26,7 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/82e5687b1ffe836785b0fb9c4197bc3cdaf6813b/downloads/windows/ATP-Tiny-Toaster-1.0.1-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Tiny-Toaster-1.0.1-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Tiny-Toaster-1.0.1-macOS-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-TINY-TOASTER-1.0.1-macOS-r8.pkg) |
 
 # Install and use
 ---
@@ -35,7 +34,7 @@ Extract the ZIP and copy the complete bundle to your plugin folder, then reopen 
 
 **Windows:** Copy `ATP Tiny Toaster.vst3` to `C:\Program Files\Common Files\VST3` or your user VST3 folder.
 
-**Mac:** Requires macOS 11 or later. Copy `ATP Tiny Toaster.vst3` to `~/Library/Audio/Plug-Ins/VST3/`, or `ATP Tiny Toaster.component` to `~/Library/Audio/Plug-Ins/Components/`. Mac bundles are Developer ID signed and notarized. Apple Silicon runtime is verified; universal binaries also include Intel code.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included.
 
 **Using the interface:** Drag or wheel Heat and Mix; hold Shift for fine adjustment. Click Bias to select its alternate response. Knobs edit continuously.
 

@@ -21,16 +21,13 @@ A stereo compressor and limiter with automatic level compensation, adaptive reco
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/82e5687b1ffe836785b0fb9c4197bc3cdaf6813b/downloads/windows/ATP-Redux-Axx-1.0.1-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Redux-Axx-1.0.1-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/86b0c405c7c1f57f449e99578a7e6038ddfc7d6c/downloads/macos/ATP-Redux-Axx-1.0.1-macOS-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-REDUX-AXX-1.0.1-macOS-r8.pkg) |
 
 # Install and use
 ---
 **Windows:** Extract the ZIP and copy the complete `ATP Redux Axx.vst3` folder into `C:\Program Files\Common Files\VST3`. Replace the earlier copy of the same plugin, then restart or rescan your host. Windows x64 VST3; stereo input and output.
 
-**Mac VST3:** Extract the ZIP and copy the complete `.vst3` bundle into `~/Library/Audio/Plug-Ins/VST3/`, then rescan your host.
-
-**Mac AU:** Extract the ZIP and copy the complete `.component` bundle into `~/Library/Audio/Plug-Ins/Components/`, then rescan your AU host.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included.
 
 Mac downloads are universal Apple Silicon / Intel builds for macOS 11 or later, Developer ID signed and Apple notarized. Back up the previous version outside the host scan folders before replacing it.
 

@@ -24,14 +24,13 @@ Bring weight and movement to drums, room microphones and other sounds that benef
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Demon-Love-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e3db1b79498e2aaf2fa32b6a98a5823d561cf0bd/downloads/macos/ATP-Demon-Love-macOS-universal-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/f27cf3ea5de724b0a34a7d02cf36c530d4b8bbfa/downloads/macos/ATP-Demon-Love-1.0.1-macOS-universal-AU.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-DEMON-LOVE-1.0.1-macOS-r8.pkg) |
 
 # Install and use
 ---
 Extract the ZIP and copy the complete `ATP Demon Love.vst3` folder into `%LOCALAPPDATA%\Programs\Common\VST3` or your system VST3 folder, then rescan your host. This is a separate plugin; it can be installed alongside Demon Lock and Demon Lock XL.
 
-**Mac:** Requires macOS 11 or later and a VST3 or AU host. Extract the ZIP and copy `ATP Demon Love.vst3` to `~/Library/Audio/Plug-Ins/VST3/`, or `ATP Demon Love.component` to `~/Library/Audio/Plug-Ins/Components/`. Reopen and rescan your host. The Mac packages are Developer ID signed and notarized by Apple. Universal Apple Silicon and Intel binaries are included; runtime validation was performed on Apple Silicon. AU uses 32-bit floating-point audio.
+**Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included. AU uses 32-bit floating-point audio.
 
 **Using the interface:** Drag or wheel the knobs, double-click to reset and hold Shift for fine adjustment. Click SLOW or FAST to select the release mode. The selected button has a tinted face and glowing strip. Click the lock icon for detented or continuous manual edits; automation and recalled values remain continuous.
 
