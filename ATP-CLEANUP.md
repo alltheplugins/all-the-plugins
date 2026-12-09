@@ -17,7 +17,7 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/1bf4bb2f12911b974f029d21aea4af5459366c04/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c00de50368d83c25554c211f6b92adaf78315a88/downloads/macos/ATP-Cleanup-1.1.3-macOS-r6.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/96cc8614d8428e932c507e5ca202f4039b5c5949/downloads/macos/ATP-Cleanup-1.1.3-macOS-r7.pkg) |
 | macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/fa860dd66069622117ff54cb7d2fb2d70e1ce136/downloads/macos/ATP-Cleanup-1.1.2-macOS-VST3.zip) |
 | macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/549574b890665035731e6cbf1f8d41bbf973837f/downloads/macos/ATP-Cleanup-1.1.2-macOS-AU.zip) |
 
@@ -42,6 +42,11 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+
+**Mac 1.1.3 installer update**
+
+- Fixed a Mac installer issue that could block installation when only one plug-in format was selected or when the documentation folder was missing.
+
 **Cleanup 1.1.3**
 
 - Fixed an issue where Undo or Redo could overwrite a newer change from your DAW.

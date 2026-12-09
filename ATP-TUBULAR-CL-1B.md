@@ -14,6 +14,11 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 
 # Release notes
 ---
+
+**Mac 1.0.2 installer update**
+
+- Fixed a Mac installer issue that could block installation when only one plug-in format was selected or when the documentation folder was missing.
+
 **Mac 1.0.2**
 
 - Fixed an issue that could mute audio in the AU version in REAPER.
@@ -29,7 +34,7 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/b2c977df8bf1ab9cd7b35994946c933de10ba52c/downloads/windows/ATP-Tubular-CL-1B-Windows-VST3.zip) |
-| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c00de50368d83c25554c211f6b92adaf78315a88/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS-r6.pkg) |
+| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/96cc8614d8428e932c507e5ca202f4039b5c5949/downloads/macos/ATP-Tubular-CL-1B-1.0.2-macOS-r7.pkg) |
 
 # Install and use
 ---
