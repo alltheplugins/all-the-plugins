@@ -2,7 +2,7 @@
 ---
 Dynamic resonance control for vocals, instruments, and mixes.
 
-**Release version:** v1.2.3
+**Release version:** v1.2.4
 
 ![smooth(e) editor](screenshots/ATP-Smooth-e.png)
 
@@ -16,6 +16,10 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+**1.2.4**
+
+- Updated the ATP top bar and added Check for Updates to the Help menu.
+
 
 **Mac 1.2.3 installer update**
 
@@ -108,8 +112,8 @@ Existing presets and automation remain compatible.
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/353288b7e2cd31c0289de96110e4fe063c357147/downloads/windows/ATP-smooth-e-1.2.3-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e5b52c40a8dad0cc2fab684b4b7ec07987f5c973/downloads/macos/ATP-smooth-e-1.2.3-macOS-r8.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/a712b3cb6cdab444c6abbb9f6eec6be0fbd26b77/downloads/windows/ATP-smooth-e-1.2.4-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/a712b3cb6cdab444c6abbb9f6eec6be0fbd26b77/downloads/macos/ATP-smooth-e-1.2.4-macOS-r8.pkg) |
 
 # Install and use
 ---
