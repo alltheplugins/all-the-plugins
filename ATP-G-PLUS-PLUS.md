@@ -4,7 +4,7 @@ ATP G++ gives your mix that finished-record sound. It’s the classic console gl
 
 Put G++ up against your favorite buss compressor and judge it by what you hear. The logo doesn’t make the mix sound better, and neither does the price tag. The big names are selling you the badge. G++ gives you the sound for free. Now go make music.
 
-**Release version:** v1.0.0
+**Release version:** v1.1.0
 
 ![ATP G++ editor](screenshots/ATP-G-Plus-Plus.png)
 
@@ -16,6 +16,10 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 
 # Release notes
 ---
+**1.1.0**
+
+- Added the standard ATP top bar with Undo, Redo, and Check for Updates.
+
 **Mac AU 1.0.1**
 
 - Fixed a display issue when a DAW changed the size of the Audio Unit plug-in window.
@@ -25,12 +29,12 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ed6b867a02212142ba9346fc88aa2b07e865b29c/downloads/windows/ATP%20G%2B%2B.vst3) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7eca742d91a0ac4cb0ff0654dd49ed8051128980/downloads/macos/ATP-G-PLUS-PLUS-1.0.1-macOS-r8.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/21aca5cbd0346701d01b46da6a2baed3d91a3158/downloads/windows/ATP-G-PLUS-PLUS-1.1.0-Windows-x64-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/21aca5cbd0346701d01b46da6a2baed3d91a3158/downloads/macos/ATP-G-PLUS-PLUS-1.1.0-macOS-r8.pkg) |
 
 # Install and use
 ---
-Download the standalone `ATP G++.vst3` file. First move any bundle folders named `ATP G++.vst3`, `ATP Bus-Comp.vst3` or `BusComp.vst3` outside all host scan folders. These names share the same plug-in identity. Copy the downloaded file directly to `C:\Program Files\Common Files\VST3`, then rescan plug-ins and load **ATP G++** on a track or bus. For later file updates, keep a backup outside the scan folders and replace the existing file.
+Extract the Windows ZIP. First move any bundle folders named `ATP G++.vst3`, `ATP Bus-Comp.vst3` or `BusComp.vst3` outside all host scan folders. These names share the same plug-in identity. Copy the complete `ATP G++.vst3` from the ZIP to `C:\Program Files\Common Files\VST3`, then rescan plug-ins and load **ATP G++** on a track or bus. For later file updates, keep a backup outside the scan folders and replace the existing file.
 
 **Mac:** Open the notarized Mac Installer, choose AU, VST3, or both, then reopen or rescan your host. Requires macOS 11 or later. Universal Apple Silicon and Intel binaries are included. External sidechain routing in AU requires a host that supports it.
 
