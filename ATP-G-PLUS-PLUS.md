@@ -1,6 +1,8 @@
 # ATP G++
 ---
-ATP G++ is a faithful recreation of the SSL G-Comp 500 Series stereo bus compressor that’s lived on my drum bus since 2019. My favorite move is to slam the drums, then dial back the Mix until the dry attack comes through. That’s how I get the energy I want without flattening the kit. That same snap can tighten up a stack of guitars, hold backing vocals together, or give a full mix a little glue. I’m sharing it free so you can make it your own.
+ATP G++ gives your mix that finished-record sound. It’s the classic console glue you’ve heard on hit records for decades.
+
+Put G++ up against your favorite buss compressor and judge it by what you hear. The logo doesn’t make the mix sound better, and neither does the price tag. The big names are selling you the badge. G++ gives you the sound for free. Now go make music.
 
 **Release version:** v1.0.0
 
