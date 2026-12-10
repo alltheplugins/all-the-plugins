@@ -14,6 +14,10 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 
 # Release notes
 ---
+**Mac 1.1.0 installer update**
+
+- Fixed a Mac installer error that could occur when replacing an existing plug-in. You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” The plug-in itself hasn’t changed.
+
 **1.1.0**
 
 - Added the standard ATP top bar with Undo, Redo, and Check for Updates.
@@ -39,7 +43,7 @@ Shape vocal, bass and instrument dynamics with linked stereo compression and a V
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c658d63b3440619df631a16896179e1a3e6e0821/downloads/windows/ATP-Tubular-CL-1B-1.1.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/c658d63b3440619df631a16896179e1a3e6e0821/downloads/macos/ATP-Tubular-CL-1B-1.1.0-macOS-r8.pkg) |
+| macOS | macOS 11+ | AU / VST3 | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e0b0f0d0d361d1bc56a4f24212fb2fbb417760e7/downloads/macos/ATP-Tubular-CL-1B-1.1.0-macOS-r10.pkg) |
 
 # Install and use
 ---
