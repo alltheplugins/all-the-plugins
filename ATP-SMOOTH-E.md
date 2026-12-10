@@ -16,6 +16,10 @@ Start in **Soft** mode and bring up **Depth** until the problem sits back in the
 
 # Release notes
 ---
+**Mac 1.2.4 installer update**
+
+- Fixed a Mac installer error that could occur when replacing an existing plug-in. You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” The plug-in itself hasn’t changed.
+
 **1.2.4**
 
 - Updated the ATP top bar and added Check for Updates to the Help menu.
@@ -113,7 +117,7 @@ Existing presets and automation remain compatible.
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/a712b3cb6cdab444c6abbb9f6eec6be0fbd26b77/downloads/windows/ATP-smooth-e-1.2.4-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/a712b3cb6cdab444c6abbb9f6eec6be0fbd26b77/downloads/macos/ATP-smooth-e-1.2.4-macOS-r8.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/e0b0f0d0d361d1bc56a4f24212fb2fbb417760e7/downloads/macos/ATP-smooth-e-1.2.4-macOS-r10.pkg) |
 
 # Install and use
 ---
