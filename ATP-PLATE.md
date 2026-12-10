@@ -2,7 +2,7 @@
 ---
 A workhorse plate reverb with a dense, smooth tail.
 
-**Release version:** v1.0
+**Release version:** v1.0.1
 
 ![ATP Plate editor](screenshots/ATP-Plate.png)
 
@@ -16,8 +16,8 @@ ATP Plate is a plate reverb for adding depth and sustain to a track without givi
 ---
 | Platform | Format | Download |
 | --- | --- | --- |
-| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/582fb9a918e121edb1eaa24606325f85c42f2d89/downloads/windows/ATP-Plate-Windows-VST3-1.0.0.zip) |
-| macOS | AU / VST3 | [Mac installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5c09e02ed3dbce63cdad68dbb424005599516886/downloads/macos/ATP-Plate-1.0.0-macOS-r10.pkg) |
+| Windows x64 | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9d6f20f6df896284eb9e2332f230be593fa6a4dd/downloads/windows/ATP-Plate-Windows-VST3-1.0.1.zip) |
+| macOS | AU / VST3 | [Mac installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/9d6f20f6df896284eb9e2332f230be593fa6a4dd/downloads/macos/ATP-Plate-1.0.1-macOS.pkg) |
 
 Mac: Open the downloaded installer and select AU, VST3, or both. Reopen your DAW after installation.
 
@@ -35,6 +35,10 @@ Close your DAW. Extract the ZIP, copy the complete ATP Plate.vst3 folder to C:\P
 
 # Release notes
 ---
+**1.0.1**
+
+- Aligned the Undo, Redo, and Help buttons in the top bar.
+
 **Mac 1.0 installer update**
 
 - The Mac installer now lets you install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” The plug-in itself hasn’t changed.
