@@ -2,7 +2,7 @@
 ---
 A FET-style transient shaper with dry/wet blending, tone control and adjustable Slap.
 
-**Release version:** v1.0.2
+**Release version:** v1.1.0
 
 ![FetSlap editor](screenshots/ATP-FetSlap.png)
 
@@ -14,6 +14,10 @@ Bring out the leading edge of drums and percussion, or add bite to picked guitar
 
 # Release notes
 ---
+**1.1.0**
+
+- Added the standard ATP top bar with Undo, Redo, and Check for Updates.
+
 **1.0.2**
 
 - Fixed an issue where the control lock could turn itself back on when you reopened the plug-in window.
@@ -27,8 +31,8 @@ Bring out the leading edge of drums and percussion, or add bite to picked guitar
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/85e8ffdcf5db603f389d6bb2837fc7b29d60da08/downloads/windows/ATP-FetSlap-1.0.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/85e8ffdcf5db603f389d6bb2837fc7b29d60da08/downloads/macos/ATP-FetSlap-1.0.2-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2c1f7edb3b00b5fbfbf4dd55eab00099dc278fbf/downloads/windows/ATP-FetSlap-1.1.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2c1f7edb3b00b5fbfbf4dd55eab00099dc278fbf/downloads/macos/ATP-FetSlap-1.1.0-macOS-r10.pkg) |
 
 # Install and use
 ---
