@@ -14,6 +14,10 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 
 # Release notes
 ---
+**Mac 1.0.3 installer update**
+
+- You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose ‘Install for all users of this computer.’ The plug-in itself hasn’t changed.
+
 **Mac 1.0.3**
 
 - Fixed a crash that could occur when quitting REAPER after checking for updates in the Mac Audio Unit.
@@ -35,7 +39,7 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2af7f6c3675d9e3863131a34cf6c364a5460ab30/downloads/windows/ATP-Tiny-Toaster-1.0.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/6da1daef010b18da6f0375b20d9faa582f8f977f/downloads/macos/ATP-Tiny-Toaster-1.0.3-macOS-r8.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-Tiny-Toaster-1.0.3-macOS-r10.pkg) |
 
 # Install and use
 ---

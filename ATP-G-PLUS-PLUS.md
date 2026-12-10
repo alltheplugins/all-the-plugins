@@ -16,6 +16,10 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 
 # Release notes
 ---
+**Mac 1.1.0 installer update**
+
+- You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose ‘Install for all users of this computer.’ The plug-in itself hasn’t changed.
+
 **1.1.0**
 
 - Added the standard ATP top bar with Undo, Redo, and Check for Updates.
@@ -30,7 +34,7 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/21aca5cbd0346701d01b46da6a2baed3d91a3158/downloads/windows/ATP-G-PLUS-PLUS-1.1.0-Windows-x64-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/21aca5cbd0346701d01b46da6a2baed3d91a3158/downloads/macos/ATP-G-PLUS-PLUS-1.1.0-macOS-r8.pkg) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-G-PLUS-PLUS-1.1.0-macOS-r10.pkg) |
 
 # Install and use
 ---
