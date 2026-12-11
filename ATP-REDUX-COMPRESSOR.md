@@ -2,13 +2,17 @@
 ---
 A stereo soft-knee compressor and expander with adaptive release, linked limiting, parallel mix and an optional stereo sidechain.
 
-**Release version:** v1.0
+**Release version:** v1.1.0
 
 ![Redux Compressor editor](screenshots/ATP-Redux-Compressor.png)
 
 
 # Release notes
 ---
+**1.1.0**
+
+- Added the standard ATP top bar with Undo, Redo, and Check for Updates.
+
 **Mac 1.0.1 installer update**
 
 - You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose ‘Install for all users of this computer.’ The plug-in itself hasn’t changed.
@@ -22,8 +26,8 @@ A stereo soft-knee compressor and expander with adaptive release, linked limitin
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/db691052cc5cad254a979e5ea04f703c27d422fb/downloads/windows/ATP-Redux-Compressor-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-REDUX-COMPRESSOR-1.0.1-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/windows/ATP-Redux-Compressor-1.1.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/macos/ATP-Redux-Compressor-1.1.0-macOS.pkg) |
 
 # Install and use
 ---
