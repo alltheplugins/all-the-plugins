@@ -2,7 +2,7 @@
 ---
 A vocal compressor with drive, body shaping, dry/wet blending and a switchable lo-fi circuit.
 
-**Release version:** v1.0.2
+**Release version:** v1.1.0
 
 ![DriveComp editor](screenshots/ATP-DriveComp.png)
 
@@ -14,6 +14,10 @@ Shape vocal dynamics with DRIVE, adjust the low-end balance with BODY and use GA
 
 # Release notes
 ---
+**1.1.0**
+
+- Added the standard ATP top bar with Undo, Redo, and Check for Updates.
+
 **1.0.2**
 
 - Fixed an issue where the control lock could turn itself back on when you reopened the plug-in window.
@@ -27,8 +31,8 @@ Shape vocal dynamics with DRIVE, adjust the low-end balance with BODY and use GA
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/85e8ffdcf5db603f389d6bb2837fc7b29d60da08/downloads/windows/ATP-DriveComp-1.0.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/85e8ffdcf5db603f389d6bb2837fc7b29d60da08/downloads/macos/ATP-DriveComp-1.0.2-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/windows/ATP-DriveComp-1.1.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/macos/ATP-DriveComp-1.1.0-macOS.pkg) |
 
 # Install and use
 ---
