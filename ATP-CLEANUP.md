@@ -18,14 +18,12 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/73d6851844bf204558f6839a803f7b74149a85ed/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.4.zip) |
 | macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5c09e02ed3dbce63cdad68dbb424005599516886/downloads/macos/ATP-Cleanup-1.1.4-macOS-r10.pkg) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/fa860dd66069622117ff54cb7d2fb2d70e1ce136/downloads/macos/ATP-Cleanup-1.1.2-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/549574b890665035731e6cbf1f8d41bbf973837f/downloads/macos/ATP-Cleanup-1.1.2-macOS-AU.zip) |
 
 
 
 # Install and use
 ---
-For Mac VST3, extract the ZIP and copy the .vst3 bundle to `~/Library/Audio/Plug-Ins/VST3/`. For Mac AU, copy the .component bundle to `~/Library/Audio/Plug-Ins/Components/`. Restart or rescan the host.
+On Mac, open the notarized Mac Installer (.pkg). Choose to install for just your account or for everyone on the Mac, then select AU, VST3, or both. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” Restart or rescan your DAW after installation.
 
 Extract the ZIP and copy the complete `ATP Cleanup.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` for the current user, or `C:\Program Files\Common Files\VST3` for all users. Restart or rescan your DAW, then insert Cleanup before your compressor.
 

@@ -20,12 +20,10 @@ The detector listens across 57 frequency bands, centered from about 1.35 to 6.8 
 | --- | --- | --- | --- |
 | Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2af7f6c3675d9e3863131a34cf6c364a5460ab30/downloads/windows/ATP-Finish-1.1.3-Windows-VST3.zip) |
 | macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-Finish-1.1.3-macOS-r10.pkg) |
-| macOS | macOS 11+ | VST3 | [Mac VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-VST3.zip) |
-| macOS | macOS 11+ | AU | [Mac AU](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/7358ae7869a46608b3f82c93f2fb06eac0b27225/downloads/macos/ATP-Finish-1.1.1-macOS-AU.zip) |
 
 # Install and use
 ---
-On Mac, extract the ZIP. Copy the .vst3 bundle to ~/Library/Audio/Plug-Ins/VST3/ or the .component bundle to ~/Library/Audio/Plug-Ins/Components/, then restart or rescan your DAW.
+On Mac, open the notarized Mac Installer (.pkg). Choose to install for just your account or for everyone on the Mac, then select AU, VST3, or both. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” Restart or rescan your DAW after installation.
 
 Extract the ZIP and copy the complete `ATP Finish.vst3` folder to `%LOCALAPPDATA%\Programs\Common\VST3` for the current user, or `C:\Program Files\Common Files\VST3` for all users. Restart or rescan your DAW, then insert Finish after compression and tone shaping.
 
