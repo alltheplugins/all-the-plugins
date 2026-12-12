@@ -2,13 +2,17 @@
 ---
 A four-voice stereo doubler with independent delay, detune, modulation and tone controls.
 
-**Release version:** v1.1.0
+**Release version:** v2.0.0
 
 ![Double Trouble editor](screenshots/ATP-Double-Trouble.png)
 
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **1.1.0**
 
 - Added the standard ATP top bar with Undo, Redo, and Check for Updates.
@@ -26,8 +30,8 @@ A four-voice stereo doubler with independent delay, detune, modulation and tone 
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/windows/ATP-Double-Trouble-1.1.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/macos/ATP-Double-Trouble-1.1.0-macOS.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Double-Trouble-2.0.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Double-Trouble-2.0.0-macOS.pkg) |
 
 # Install and use
 ---

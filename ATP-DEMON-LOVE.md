@@ -2,7 +2,7 @@
 ---
 Compression, saturation, tone shaping and parallel mix for forceful dynamics.
 
-**Release version:** v1.1.0
+**Release version:** v2.0.0
 
 ![Demon Love editor](screenshots/ATP-Demon-Love.png)
 
@@ -14,6 +14,10 @@ Bring weight and movement to drums, room microphones and other sounds that benef
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **1.1.0**
 
 - Added the standard ATP top bar with Undo, Redo, and Check for Updates.
@@ -31,8 +35,8 @@ Bring weight and movement to drums, room microphones and other sounds that benef
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2c1f7edb3b00b5fbfbf4dd55eab00099dc278fbf/downloads/windows/ATP-Demon-Love-1.1.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2c1f7edb3b00b5fbfbf4dd55eab00099dc278fbf/downloads/macos/ATP-Demon-Love-1.1.0-macOS-r10.pkg) |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Demon-Love-2.0.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Demon-Love-2.0.0-macOS.pkg) |
 
 # Install and use
 ---

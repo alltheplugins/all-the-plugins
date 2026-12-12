@@ -4,7 +4,7 @@ ATP G++ gives your mix that finished-record sound. It’s the classic console gl
 
 Put G++ up against your favorite buss compressor and judge it by what you hear. The logo doesn’t make the mix sound better, and neither does the price tag. The big names are selling you the badge. G++ gives you the sound for free. Now go make music.
 
-**Release version:** v1.1.0
+**Release version:** v2.0.0
 
 ![ATP G++ editor](screenshots/ATP-G-Plus-Plus.png)
 
@@ -16,6 +16,10 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **Mac 1.1.0 installer update**
 
 - You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose ‘Install for all users of this computer.’ The plug-in itself hasn’t changed.
@@ -33,8 +37,8 @@ ATP G++ applies stereo bus compression to drum groups and full mixes. Use Mix to
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/21aca5cbd0346701d01b46da6a2baed3d91a3158/downloads/windows/ATP-G-PLUS-PLUS-1.1.0-Windows-x64-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-G-PLUS-PLUS-1.1.0-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-G-PLUS-PLUS-2.0.0-Windows-x64-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-G++-2.0.0-macOS.pkg) |
 
 # Install and use
 ---

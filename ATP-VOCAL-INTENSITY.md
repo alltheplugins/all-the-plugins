@@ -2,7 +2,7 @@
 ---
 Drive and automatic leveling with high-pass, low-pass and bright-shaping controls.
 
-**Release version:** v1.2.0
+**Release version:** v2.0.0
 
 ![Vocal Intensity editor](screenshots/ATP-Vocal-Intensity.png)
 
@@ -14,6 +14,10 @@ Bring a vocal forward with drive and automatic leveling, then shape its weight a
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **1.2.0**
 
 - Added the standard ATP top bar with Undo, Redo, and Check for Updates.
@@ -31,8 +35,8 @@ Bring a vocal forward with drive and automatic leveling, then shape its weight a
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/windows/ATP-Vocal-Intensity-1.2.0-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/8c9c868b89d754cf1c5bb8db79da13793f0ec140/downloads/macos/ATP-Vocal-Intensity-1.2.0-macOS.pkg) |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Vocal-Intensity-2.0.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Vocal-Intensity-2.0.0-macOS.pkg) |
 
 # Install and use
 ---
