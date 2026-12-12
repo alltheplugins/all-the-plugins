@@ -2,7 +2,7 @@
 ---
 Tube-style saturation with drive, bias and parallel mix.
 
-**Release version:** v1.0.3
+**Release version:** v2.0.0
 
 ![Tiny Toaster editor](screenshots/ATP-Tiny-Toaster.png)
 
@@ -14,6 +14,10 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **Mac 1.0.3 installer update**
 
 - You can now install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose ‘Install for all users of this computer.’ The plug-in itself hasn’t changed.
@@ -38,8 +42,8 @@ Add saturation to drums, vocals or instruments, then blend the processed signal 
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/2af7f6c3675d9e3863131a34cf6c364a5460ab30/downloads/windows/ATP-Tiny-Toaster-1.0.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/63d233ba45de36fdf9158e5aa3519a004fd98994/downloads/macos/ATP-Tiny-Toaster-1.0.3-macOS-r10.pkg) |
+| Windows | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Tiny-Toaster-2.0.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Tiny-Toaster-2.0.0-macOS.pkg) |
 
 # Install and use
 ---

@@ -2,7 +2,7 @@
 ---
 Adaptive vocal cleanup with one knob.
 
-**Release version:** v1.1.4
+**Release version:** v2.0.0
 
 ![ATP Cleanup editor](screenshots/ATP-Cleanup.png)
 
@@ -16,8 +16,8 @@ Control breaths, plosives, rumble and sibilance before compression. Adaptive noi
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/73d6851844bf204558f6839a803f7b74149a85ed/downloads/windows/ATP-Cleanup-Windows-VST3-1.1.4.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/5c09e02ed3dbce63cdad68dbb424005599516886/downloads/macos/ATP-Cleanup-1.1.4-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Cleanup-Windows-VST3-2.0.0.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Cleanup-2.0.0-macOS.pkg) |
 
 
 
@@ -40,6 +40,10 @@ Drag vertically to adjust the knob. Hold Shift for fine adjustment, or use the w
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **Mac 1.1.4 installer update**
 
 - The Mac installer now lets you install for just your account or for everyone on the Mac. If you’re updating a copy installed for everyone, choose “Install for all users of this computer.” The plug-in itself hasn’t changed.

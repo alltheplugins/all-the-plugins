@@ -2,13 +2,17 @@
 ---
 A stereo compressor and limiter with automatic level compensation, adaptive recovery and three simple controls.
 
-**Release version:** v1.0.3
+**Release version:** v2.0.0
 
 ![Redux Axx editor](screenshots/ATP-Redux-Axx.png)
 
 
 # Release notes
 ---
+**2.0.0**
+
+- Updated to version 2.0.0. This release carries forward the current features and fixes.
+
 **Mac 1.0.3**
 
 - Fixed a Mac Audio Unit crash that could occur when quitting REAPER after removing Redux Axx.
@@ -30,8 +34,8 @@ A stereo compressor and limiter with automatic level compensation, adaptive reco
 ---
 | Platform | Minimum OS | Format | Download |
 | --- | --- | --- | --- |
-| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/27693dbcb1f1e31ea3b9053caeabed57f8161c0e/downloads/windows/ATP-Redux-Axx-1.0.2-Windows-VST3.zip) |
-| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/6164cb449f62e66b4aa61c67ef644bbae26c7119/downloads/macos/ATP-Redux-Axx-1.0.3-macOS-r10.pkg) |
+| Windows x64 | Not specified | VST3 | [Windows VST3](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/windows/ATP-Redux-Axx-2.0.0-Windows-VST3.zip) |
+| macOS | macOS 11+ | VST3 + AU | [Mac Installer](https://raw.githubusercontent.com/alltheplugins/all-the-plugins/ca378661de490800b8d3179901299bb63d7bf960/downloads/macos/ATP-Redux-Axx-2.0.0-macOS-r10.pkg) |
 
 # Install and use
 ---
