@@ -35,3 +35,7 @@ Download the individual plugin from its page. Extract ZIP downloads and copy the
 # License
 ---
 Each plugin page includes its full applicable license and third-party notices. The repository LICENSE applies to repository material.
+
+# Release validation
+---
+For maintainers, every public plugin launch or update must also pass the [ATP public release gate](AGENTS.md), including independent product URLs, sitemap coverage, existing update compatibility, and website verification before release closure.
